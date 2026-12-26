@@ -17,5 +17,10 @@ if (matchMedia('(hover: none)').matches) {
   document.querySelectorAll('[data-color]').forEach((el) => centro.observe(el));
 }
 
-new IntersectionObserver(([e]) => document.querySelector('[data-barra]').classList.toggle('se-ve', !e.isIntersecting))
-  .observe(document.querySelector('[data-portada-botones]'));
+// La barra fija se esconde mientras haya otros botones de contacto a la vista
+const aLaVista = new Set();
+const contacto = new IntersectionObserver((es) => {
+  es.forEach((e) => aLaVista[e.isIntersecting ? 'add' : 'delete'](e.target));
+  document.querySelector('[data-barra]').classList.toggle('se-ve', !aLaVista.size);
+});
+document.querySelectorAll('[data-contacto]').forEach((el) => contacto.observe(el));

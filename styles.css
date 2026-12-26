@@ -68,24 +68,28 @@ img { display: block; width: 100%; }
 
 /* El gimnasio */
 .gimnasio { padding: var(--aire) var(--margen); text-align: center; }
-.bajada { max-width: 52ch; margin: 2.75rem auto 0; font-size: 1.125rem; }
+.bajada { max-width: 52ch; text-wrap: pretty; margin: 2.75rem auto 0; font-size: 1.125rem; }
 .tarjetas { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; max-width: 74rem; margin: clamp(2.5rem, 5vw, 4rem) auto 0; }
 .tarjeta { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--negro); color: var(--blanco); }
 .tarjeta:first-child { grid-column: 1 / -1; aspect-ratio: 5 / 4; }
 .tarjeta img { height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.1) brightness(1.05); transition: filter 500ms ease; }
-.tarjeta.se-ve img { filter: contrast(1.12) saturate(1.3); }
+.tarjeta.se-ve img { filter: contrast(1.06) saturate(1.05); }
 .tarjeta h3 { position: absolute; inset: auto auto 0 0; padding: 0.35rem 0.75rem 0.3rem; background: var(--negro); font-family: var(--titulo); font-weight: 900; font-size: clamp(1.75rem, 4vw, 3.25rem); line-height: 1; text-transform: uppercase; }
+.suplementos { margin-top: 1.75rem; font-size: 1.125rem; }
+.suplementos a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; }
 
 /* Precios */
-.precios { padding: var(--aire) var(--margen); background: var(--carbon); }
-.precios__intro { max-width: 46ch; margin-top: 2.5rem; font-size: 1.125rem; }
-.planes { margin-top: clamp(2rem, 4vw, 3rem); border-top: 2px solid var(--blanco); }
-.plan { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.15rem 1rem; padding: 1rem 0; border-bottom: 2px solid var(--blanco); text-decoration: none; transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease; }
-.plan__tiempo, .plan__precio { font-family: var(--titulo); font-weight: 900; font-size: clamp(2.5rem, 5.5vw, 4.5rem); line-height: 1; text-transform: uppercase; }
-.plan__precio, .plan__pedir { text-align: right; }
-.plan__mes { font-weight: 600; }
-.plan__pedir { font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
+.precios { padding: clamp(3rem, 5vw, 4.5rem) var(--margen) var(--aire); background: var(--carbon); }
+.precios__intro { max-width: 46ch; margin-top: 1.75rem; font-size: 1.125rem; }
+.planes { margin-top: 1.75rem; border-top: 2px solid var(--blanco); }
+.plan { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.4rem 0.5rem; padding: 0.75rem 0; border-bottom: 2px solid var(--blanco); text-decoration: none; transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease; }
+.plan__tiempo, .plan__precio { font-family: var(--titulo); font-weight: 900; font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1; text-transform: uppercase; }
+.plan__precio { text-align: right; }
+.plan__tiempo { white-space: nowrap; }
+.plan__mes { font-weight: 600; line-height: 1.4; }
+.plan__pedir { display: inline-flex; align-items: center; justify-self: end; gap: 0.4rem; min-height: 2.5rem; padding-inline: 0.75rem; box-shadow: inset 0 0 0 2px currentColor; font-weight: 700; white-space: nowrap; }
 .plan--anual { border-color: var(--amarillo); background: var(--amarillo); color: var(--negro); box-shadow: -1rem 0 var(--amarillo), 1rem 0 var(--amarillo); }
+.plan--anual .plan__pedir { background: var(--negro); color: var(--blanco); box-shadow: none; }
 .descuentos { display: grid; gap: 1.25rem 3rem; margin-top: clamp(3rem, 6vw, 5rem); }
 .descuentos h3 { font-family: var(--titulo); font-weight: 900; font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1; text-transform: uppercase; }
 .descuentos li { display: flex; justify-content: space-between; gap: 1.5rem; padding-block: 0.6rem; border-bottom: 1px solid #6b6b6b; }
@@ -100,7 +104,7 @@ img { display: block; width: 100%; }
 .chat { display: grid; gap: 3rem; padding: var(--aire) var(--margen); background: var(--azul); --barra: var(--negro); }
 .chat__texto p { margin-top: 2.5rem; max-width: 36ch; font-size: 1.125rem; }
 .celular { justify-self: center; width: min(19rem, 82vw); padding: 0.6rem; border-radius: 2.4rem; background: var(--negro); }
-.celular__pantalla { min-height: 33rem; border-radius: 1.9rem; background: #ece5dd; color: var(--negro); }
+.celular__pantalla { min-height: 24rem; border-radius: 1.9rem; background: #ece5dd; color: var(--negro); }
 .celular__cabeza { display: flex; align-items: center; gap: 0.6rem; padding: 1.1rem 1.1rem 0.8rem; background: var(--negro); color: var(--blanco); }
 .celular__cabeza .logo { width: 2.5rem; height: 2.5rem; }
 .celular__cabeza strong { display: block; line-height: 1.2; }
@@ -113,15 +117,12 @@ img { display: block; width: 100%; }
 .preguntas p { font-weight: 600; }
 .preguntas .boton { justify-content: flex-start; white-space: normal; }
 
-/* Tienda */
-.tienda { padding: var(--aire) var(--margen); text-align: center; }
-.tienda .boton { margin-top: 2rem; background: var(--negro); color: var(--blanco); }
-
 /* Ubicación */
 .donde { display: grid; gap: 3rem; padding: var(--aire) var(--margen); background: var(--carbon); }
 .donde__texto p { max-width: 40ch; font-size: 1.125rem; }
 .donde__texto p:first-of-type { margin-top: 2.5rem; }
-.donde__texto p + p { margin-top: 1rem; }
+.donde__texto p + p { margin-top: 0.5rem; }
+.donde__texto a:not(.boton) { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .donde__botones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
 .mapa { display: block; width: 100%; height: 22rem; border: 0; filter: grayscale(1) contrast(1.05); }
 
@@ -154,7 +155,7 @@ img { display: block; width: 100%; }
   .portada__dato { font-size: 1.125rem; }
   .tarjetas { grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
   .tarjeta:first-child { grid-column: auto; aspect-ratio: 4 / 5; }
-  .plan { grid-template-columns: 1fr auto 14rem 6rem; column-gap: 2rem; }
+  .plan { grid-template-columns: 1fr auto 15rem 9rem; column-gap: 2rem; }
   .descuentos { grid-template-columns: 1fr 2fr; }
   .pie { padding-bottom: 4rem; }
   .pie__columnas { grid-template-columns: repeat(3, 1fr); max-width: 60rem; margin-inline: auto; }
@@ -174,7 +175,7 @@ img { display: block; width: 100%; }
   .chat .titulo { font-size: clamp(3rem, 4vw, 4.75rem); }
 }
 @media (hover: hover) {
-  .tarjeta:hover img { filter: contrast(1.12) saturate(1.3); }
+  .tarjeta:hover img { filter: contrast(1.06) saturate(1.05); }
   .plan:hover { background: var(--amarillo); color: var(--negro); box-shadow: -1rem 0 var(--amarillo), 1rem 0 var(--amarillo); }
 }
 
