@@ -88,14 +88,14 @@ img { display: block; width: 100%; }
 .descuentos h3 { font-size: clamp(2rem, 3.6vw, 3rem); }
 .descuentos li { display: flex; justify-content: space-between; gap: 1.5rem; padding-block: 0.6rem; border-bottom: 1px solid #6b6b6b; }
 .descuentos li strong { color: var(--amarillo); white-space: nowrap; }
-.descuentos__pregunta { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: 0.5rem; font-weight: 700; }
+.precios__pregunta { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: 0.5rem; font-weight: 700; }
 
 /* Letrero del local */
-.letrero { height: clamp(6.5rem, 19vw, 20rem); object-fit: cover; object-position: 60% 50%; filter: contrast(1.15) saturate(1.25); }
+.letrero { height: clamp(min(6.5rem, 26vw), 19vw, 20rem); object-fit: cover; object-position: 100% 50%; filter: contrast(1.15) saturate(1.25); }
 
 /* Ubicación */
 .donde { display: grid; gap: 3rem; padding: clamp(2.5rem, 5vw, 4.5rem) var(--margen) var(--aire); background: var(--negro); }
-.donde__texto p { max-width: 40ch; font-size: 1.125rem; }
+.donde__texto p { max-width: 40ch; font-size: 1.125rem; text-wrap: pretty; }
 .donde__texto p { margin-top: 1.25rem; }
 .donde__texto p + p { margin-top: 0.5rem; }
 .donde__texto a:not(.boton) { display: inline-flex; align-items: center; min-height: 2.75rem; }
