@@ -60,8 +60,7 @@ img { display: block; width: 100%; }
 .portada__dato { margin-top: 0.35rem; max-width: 40ch; line-height: 1.45; text-wrap: pretty; }
 .portada__dato strong { display: block; color: var(--amarillo); }
 .portada__botones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
-.portada__confianza { margin-top: 0.25rem; }
-.portada__confianza a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
+.portada__confianza { margin-block: 0.75rem; }
 
 /* El gimnasio: el camino amarillo del piso recorre la sección */
 .carril { position: relative; padding-left: 3.75rem; }
@@ -81,7 +80,7 @@ img { display: block; width: 100%; }
 .plan__precio { text-align: right; }
 .plan__tiempo { white-space: nowrap; }
 .plan__mes { font-weight: 600; line-height: 1.4; }
-.plan__pedir { display: inline-flex; align-items: center; justify-self: end; gap: 0.4rem; min-height: 2.5rem; padding-inline: 0.75rem; box-shadow: inset 0 0 0 2px currentColor; font-weight: 700; white-space: nowrap; }
+.plan__pedir { grid-column: -2; display: inline-flex; align-items: center; justify-self: end; gap: 0.4rem; min-height: 2.5rem; padding-inline: 0.75rem; box-shadow: inset 0 0 0 2px currentColor; font-weight: 700; white-space: nowrap; }
 .plan--anual { border-color: var(--amarillo); background: var(--amarillo); color: var(--negro); box-shadow: -1rem 0 var(--amarillo), 1rem 0 var(--amarillo); }
 .plan--anual .plan__pedir { background: var(--negro); color: var(--blanco); box-shadow: none; }
 .descuentos { display: grid; gap: 1.25rem 3rem; margin-top: clamp(3rem, 6vw, 5rem); }
