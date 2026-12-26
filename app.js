@@ -11,12 +11,6 @@ const alVer = new IntersectionObserver((es) => es.forEach((e) => {
 }), { threshold: 0.35 });
 document.querySelectorAll('[data-ver]').forEach((el) => alVer.observe(el));
 
-// En pantallas táctiles la foto toma color al pasar por el centro
-if (matchMedia('(hover: none)').matches) {
-  const centro = new IntersectionObserver((es) => es.forEach((e) => e.target.classList.toggle('se-ve', e.isIntersecting)), { rootMargin: '-35% 0px -35% 0px' });
-  document.querySelectorAll('[data-color]').forEach((el) => centro.observe(el));
-}
-
 // La barra fija se esconde mientras haya otros botones de contacto a la vista
 const aLaVista = new Set();
 const contacto = new IntersectionObserver((es) => {
