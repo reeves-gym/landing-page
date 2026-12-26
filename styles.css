@@ -56,9 +56,7 @@ img { display: block; width: 100%; }
 .portada__texto { padding: 1.25rem var(--margen) 1.5rem; }
 .portada h1 { font-family: var(--titulo); font-weight: 900; font-size: clamp(min(3rem, 15vw), min(17.5vw, 8.6svh), 8rem); line-height: 1.02; text-transform: uppercase; }
 .portada h1 span { display: block; }
-.portada__lugar { margin-top: 0.75rem; font-size: 1.0625rem; font-weight: 700; line-height: 1.35; text-wrap: balance; }
-.portada__dato { margin-top: 0.35rem; max-width: 40ch; line-height: 1.45; text-wrap: pretty; }
-.portada__dato strong { display: block; color: var(--amarillo); }
+.portada__dato { margin-top: 0.75rem; color: var(--amarillo); font-size: 1.25rem; font-weight: 700; line-height: 1.35; }
 .portada__botones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
 
 /* El gimnasio: el camino amarillo del piso recorre la sección */
@@ -137,8 +135,7 @@ img { display: block; width: 100%; }
 @media (min-width: 48em) {
   .barra { display: none; }
   .portada .foto { --img: url(assets/portada.webp); }
-  .portada__lugar { font-size: 1.375rem; }
-  .portada__dato { font-size: 1.125rem; }
+  .portada__dato { font-size: 1.5rem; }
   .carril { display: grid; grid-template: repeat(12, minmax(6.4rem, auto)) / 1fr 10rem 1fr; padding-left: 0; }
   .carril__piso { left: calc(50% - 5rem); width: 10rem; }
   .carril h2 { top: 5.5rem; font-size: 6rem; }
