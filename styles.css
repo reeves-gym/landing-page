@@ -103,8 +103,7 @@ img { display: block; width: 100%; }
 .mapa { display: block; width: 100%; height: 22rem; border: 0; }
 
 /* Pie */
-.pie { padding: 3.5rem var(--margen) 7rem; background: var(--amarillo); color: var(--negro); }
-.pie :focus-visible { outline-color: var(--negro); }
+.pie { padding: 3.5rem var(--margen) 7rem; background: var(--azul); }
 .pie .logo { width: 6rem; height: 6rem; }
 .pie__lema p { max-width: 9em; margin-top: 1.5rem; font-family: var(--titulo); font-weight: 900; font-size: clamp(min(2.75rem, 12vw), 6vw, 5rem); line-height: 1.02; text-wrap: balance; }
 .pie a { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
@@ -173,7 +172,7 @@ img { display: block; width: 100%; }
   .mapa { height: 28rem; }
 }
 @media (hover: hover) {
-  .pie a:hover { color: var(--azul); }
+  .pie a:hover { color: var(--amarillo); }
   .plan:hover { background: var(--amarillo); color: var(--negro); box-shadow: -1rem 0 var(--amarillo), 1rem 0 var(--amarillo); }
 }
 
