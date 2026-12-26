@@ -65,9 +65,23 @@
     });
   }
 
+  /* ---------- Quick bar: aparece cuando los botones de la portada salen de pantalla ---------- */
+  const quickBar = document.querySelector('[data-quick-bar]');
+  const heroActions = document.querySelector('[data-hero-actions]');
+  if (quickBar && heroActions) {
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => {
+        quickBar.classList.toggle('is-visible', !entry.isIntersecting);
+      }).observe(heroActions);
+    } else {
+      quickBar.classList.add('is-visible');
+    }
+  }
+
   /* ---------- 3. Live Lima 24h status & clock ---------- */
   const statusEl = document.querySelector('[data-lima-status]');
   const clockEl = document.querySelector('[data-lima-clock]');
+  const heroStatusEl = document.querySelector('[data-hero-status]');
 
   const updateLimaTime = () => {
     try {
@@ -85,6 +99,9 @@
 
       if (statusEl) {
         statusEl.textContent = `Abierto ahora (${dayText}, ${timeText} en Lima): 24 horas, lunes a domingo incluidos feriados.`;
+      }
+      if (heroStatusEl) {
+        heroStatusEl.textContent = `Abierto ahora (${timeText}), también domingos y feriados.`;
       }
       if (clockEl) {
         clockEl.textContent = `${timeText} · Abierto 24 h`;

@@ -50,24 +50,20 @@
   <main id="contenido">
     <!-- CAPÍTULO 1: HERO (Dos campos: blanco tiza + azul cobalto) -->
     <section class="hero" id="inicio" data-chapter-band="chalk" aria-labelledby="hero-title">
-      <div class="hero__stage">
-        <div class="hero__upper" aria-hidden="true"></div>
-        <div class="hero__lower" aria-hidden="true"></div>
+      <h1 id="hero-title" class="hero__title lines">
+        <span class="line hero__line-top wrap"><span data-line style="--i:0">REEVES GYM</span></span>
+        <span class="line hero__line-bottom wrap"><span data-line style="--i:1"><span class="hero__number">24</span> <span class="hero__hours">HORAS</span></span></span>
+      </h1>
 
-        <div class="hero__headline-wrap wrap">
-          <h1 id="hero-title" class="hero__title lines">
-            <span class="line"><span class="hero__line-top" data-line style="--i:0">REEVES GYM</span></span>
-            <span class="line"><span class="hero__line-bottom" data-line style="--i:1">24 HORAS</span></span>
-          </h1>
-        </div>
-
-        <div class="hero__foot wrap" data-load style="--d:380ms">
-          <p class="hero__lead">
-            Gimnasio fierrero tradicional y escuela de campeones en Santa Beatriz, Lima. Abierto de lunes a domingo, incluidos feriados, desde 1989.
-          </p>
-          <div class="hero__actions">
-            <a class="button" href="#verificador">Ver mi descuento</a>
-            <a class="link hero__address-link" href="#ubicacion">Calle Teodoro Cárdenas 332</a>
+      <div class="hero__foot">
+        <div class="hero__foot-inner wrap" data-load style="--d:380ms">
+          <div class="hero__info">
+            <p class="hero__status nums" data-hero-status>Abierto todos los días, también domingos y feriados.</p>
+            <p class="hero__lead">Gimnasio fierrero desde 1989 en Calle Teodoro Cárdenas 332, Santa Beatriz, Lima.</p>
+          </div>
+          <div class="hero__actions" data-hero-actions>
+            <a class="button" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20sobre%20planes%20y%20horarios%2024%20horas." target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a>
+            <a class="button button--outline" href="https://maps.google.com/?q=Calle+Teodoro+Cardenas+332,+Santa+Beatriz,+Lima" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
           </div>
         </div>
       </div>
@@ -527,6 +523,11 @@
       </a>
     </div>
   </footer>
+
+  <nav class="quick-bar" aria-label="Contacto rápido" data-quick-bar>
+    <a class="quick-bar__link quick-bar__link--whatsapp" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20sobre%20planes%20y%20horarios%2024%20horas." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    <a class="quick-bar__link" href="https://maps.google.com/?q=Calle+Teodoro+Cardenas+332,+Santa+Beatriz,+Lima" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+  </nav>
 
   <script src="app.js" defer></script>
 </body>
