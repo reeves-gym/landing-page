@@ -57,6 +57,7 @@ img { display: block; width: 100%; }
 .portada h1 { font-family: var(--titulo); font-weight: 900; font-size: clamp(min(3rem, 15vw), min(17.5vw, 8.6svh), 8rem); line-height: 1.02; text-transform: uppercase; }
 .portada h1 span { display: block; }
 .portada__dato { margin-top: 0.75rem; color: var(--amarillo); font-size: 1.25rem; font-weight: 700; line-height: 1.35; }
+.portada__lugar { font-size: 1.125rem; }
 .portada__botones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
 
 /* El gimnasio: el camino amarillo del piso recorre la sección */
@@ -122,7 +123,7 @@ img { display: block; width: 100%; }
   html { scroll-padding-bottom: 4.5rem; }
   .cabeza nav { display: none; }
   .portada__botones { gap: 0.5rem; }
-  .portada__botones .boton, .donde__botones .boton { flex: 1 1 auto; gap: 0.4rem; padding-inline: 0.4rem; font-size: 1rem; }
+  .portada__botones .boton, .donde__botones .boton { flex: 1 1 auto; gap: 0.4rem; padding-inline: 0.5rem; font-size: 1rem; }
 }
 /* Celular con la letra del sistema muy grande */
 @media (max-width: 19em) {
