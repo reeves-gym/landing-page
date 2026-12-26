@@ -100,7 +100,7 @@ img { display: block; width: 100%; }
 .donde__texto p + p { margin-top: 0.5rem; }
 .donde__texto a:not(.boton) { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .donde__botones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
-.mapa { display: block; width: 100%; height: 22rem; border: 0; filter: grayscale(1) contrast(1.05); }
+.mapa { display: block; width: 100%; height: 22rem; border: 0; }
 
 /* Pie */
 .pie { padding: 4rem var(--margen) 7rem; background: var(--carbon); text-align: center; }
