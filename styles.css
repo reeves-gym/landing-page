@@ -53,14 +53,13 @@ img { display: block; width: 100%; }
 /* Portada */
 .portada { display: flex; flex-direction: column; min-height: calc(100svh - 4.5rem); }
 .portada .foto { --img: url(assets/portada-celular.webp); --pos: 50% 0; --ventana: 0; --luz: 0.5; position: relative; flex: 1 0 8rem; }
-.portada__texto { padding: 1.25rem var(--margen) 0.75rem; }
+.portada__texto { padding: 1.25rem var(--margen) 1.5rem; }
 .portada h1 { font-family: var(--titulo); font-weight: 900; font-size: clamp(min(3rem, 15vw), min(17.5vw, 8.6svh), 8rem); line-height: 1.02; text-transform: uppercase; }
 .portada h1 span { display: block; }
 .portada__lugar { margin-top: 0.75rem; font-size: 1.0625rem; font-weight: 700; line-height: 1.35; text-wrap: balance; }
 .portada__dato { margin-top: 0.35rem; max-width: 40ch; line-height: 1.45; text-wrap: pretty; }
 .portada__dato strong { display: block; color: var(--amarillo); }
 .portada__botones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
-.portada__confianza { margin-block: 0.75rem; }
 
 /* El gimnasio: el camino amarillo del piso recorre la sección */
 .carril { position: relative; padding-left: 3.75rem; }
