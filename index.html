@@ -3,531 +3,165 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f7f5">
-  <title>Reeves Gym &amp; TV — Gimnasio fierrero 24 horas en Santa Beatriz, Lima</title>
-  <meta name="description" content="Fundado en 1989 en Calle Teodoro Cárdenas 332, Santa Beatriz / Lince. Abierto 24 horas de lunes a domingo incluidos feriados. Protocolo Reeves, becas y descuentos vigentes.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#000000">
+  <title>Reeves Gym: gimnasio 24 horas en Santa Beatriz, Lima</title>
+  <meta name="description" content="Gimnasio abierto las 24 horas, también feriados, en Teodoro Cárdenas 332, Santa Beatriz, Lima. Máquinas, peso libre y planes desde un mes. Escríbenos por WhatsApp.">
+  <link rel="icon" href="assets/logo.webp" type="image/webp">
+  <link rel="preload" as="image" href="assets/portada-celular.webp" media="(max-width: 47.99em)">
+  <link rel="preload" as="image" href="assets/portada.webp" media="(min-width: 48em)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Big+Shoulders+Display:wght@900&display=swap" rel="stylesheet">
   <script>document.documentElement.classList.add('js');</script>
+  <script src="app.js" defer></script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <svg style="display:none"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+    <symbol id="instagram" viewBox="0 0 24 24"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></symbol>
+    <symbol id="tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
+    <symbol id="facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></symbol>
+  </svg>
 
-  <header class="site-nav" data-nav data-chapter="chalk">
-    <div class="site-nav__inner wrap">
-      <a class="site-nav__brand" href="#inicio">Reeves Gym &amp; TV</a>
-      <nav class="site-nav__links" aria-label="Navegación principal">
-        <a class="link" href="#historia">Historia</a>
-        <a class="link" href="#protocolo">Protocolo</a>
-        <a class="link" href="#verificador">Descuentos</a>
-        <a class="link" href="#ubicacion">Ubicación</a>
-      </nav>
-      <div class="site-nav__actions">
-        <a class="button site-nav__cta" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20sobre%20planes%20y%20horarios%2024%20horas." target="_blank" rel="noopener noreferrer">WhatsApp</a>
-        <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="menu-movil">Menú</button>
-      </div>
-    </div>
+  <header class="cabeza">
+    <a class="marca" href="#inicio"><img class="logo" src="assets/logo.webp" alt="" width="240" height="240">Reeves Gym</a>
+    <nav aria-label="Principal">
+      <a href="#gimnasio">El gimnasio</a>
+      <a href="#precios">Planes</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a class="boton boton--wa" data-barra href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20para%20inscribirme." target="_blank" rel="noopener noreferrer"><svg class="icono" aria-hidden="true"><use href="#wa"></use></svg>WhatsApp</a>
+    </nav>
   </header>
 
-  <div class="mobile-menu" id="menu-movil" hidden>
-    <div class="mobile-menu__inner wrap">
-      <div class="mobile-menu__top">
-        <span class="site-nav__brand">Reeves Gym &amp; TV</span>
-        <button class="site-nav__toggle mobile-menu__close" type="button">Cerrar</button>
-      </div>
-      <ul class="mobile-menu__list">
-        <li><a href="#historia">Historia</a></li>
-        <li><a href="#protocolo">Protocolo</a></li>
-        <li><a href="#verificador">Descuentos</a></li>
-        <li><a href="#ubicacion">Ubicación</a></li>
-      </ul>
-      <a class="button mobile-menu__cta" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20sobre%20planes%20y%20horarios%2024%20horas." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
-    </div>
-  </div>
-
   <main id="contenido">
-    <!-- CAPÍTULO 1: HERO (Dos campos: blanco tiza + azul cobalto) -->
-    <section class="hero" id="inicio" data-chapter-band="chalk" aria-labelledby="hero-title">
-      <div class="hero__stage">
-        <div class="hero__upper" aria-hidden="true"></div>
-        <div class="hero__lower" aria-hidden="true"></div>
-
-        <div class="hero__headline-wrap wrap">
-          <h1 id="hero-title" class="hero__title lines">
-            <span class="line"><span class="hero__line-top" data-line style="--i:0">REEVES GYM</span></span>
-            <span class="line"><span class="hero__line-bottom" data-line style="--i:1">24 HORAS</span></span>
-          </h1>
-        </div>
-
-        <div class="hero__foot wrap" data-load style="--d:380ms">
-          <p class="hero__lead">
-            Gimnasio fierrero tradicional y escuela de campeones en Santa Beatriz, Lima. Abierto de lunes a domingo, incluidos feriados, desde 1989.
-          </p>
-          <div class="hero__actions">
-            <a class="button" href="#verificador">Ver mi descuento</a>
-            <a class="link hero__address-link" href="#ubicacion">Calle Teodoro Cárdenas 332</a>
-          </div>
+    <section class="portada" id="inicio">
+      <div class="foto" role="img" aria-label="Pasillo de Reeves Gym con el camino amarillo, las mancuernas y el letrero de 24 horas al fondo"></div>
+      <div class="portada__texto">
+        <h1><span>Entrena</span> <span>sin límites.</span> <span>Vive sin</span> <span>excusas.</span></h1>
+        <p class="portada__dato">Abierto las 24 horas</p>
+        <p class="portada__lugar">Santa Beatriz, Lima</p>
+        <div class="portada__botones" data-contacto>
+          <a class="boton boton--wa" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer"><svg class="icono" aria-hidden="true"><use href="#wa"></use></svg>Escríbenos por WhatsApp</a>
+          <a class="boton boton--linea" href="#precios">Planes</a>
         </div>
       </div>
     </section>
 
-    <!-- CAPÍTULO 2: HISTORIA Y ESCUELA (Fondo amarillo campeonato) -->
-    <section class="chapter chapter--yellow about" id="historia" data-chapter-band="yellow" aria-labelledby="heading-historia">
-      <div class="wrap grid">
-        <div class="about__header" data-reveal>
-          <h2 id="heading-historia" class="head">Escuela desde 1989</h2>
-          <p class="lead about__lead">
-            Fundado por el coach internacional Marco Antonio Reeves Garay, atleta mundialista IFBB Máster 2016 y dirigente gremial, junto a Tracy Mendoza. 37 años de trayectoria, 8 campeones mundiales, 600 medallas y programa propio en Fuego TV.
-          </p>
+    <section class="carril" id="gimnasio">
+      <div class="carril__piso"><h2>El gimnasio que nunca cierra</h2></div>
+      <article class="parada">
+        <img src="assets/prensa.webp" alt="Prensa, banco y torre de discos rojos de Reeves Gym" width="1000" height="760" loading="lazy">
+        <div class="parada__texto">
+          <h3>Máquinas y peso libre</h3>
+          <p>Prensa, poleas, mancuernas y discos.</p>
         </div>
-
-        <div class="about__mosaic">
-          <figure class="about__photo-tile shutter" data-reveal>
-            <img
-              class="drift"
-              src="assets/istituto-italiano-di-cultura-en-santa-beatriz.jpg"
-              width="1920"
-              height="1440"
-              alt="Vista de Santa Beatriz en Lima, entorno urbano próximo a Calle Teodoro Cárdenas"
-              loading="lazy"
-              decoding="async"
-            >
-            <div class="about__note">
-              <p>
-                Reeves Gym &amp; TV transmite por Fuego TV (TDT 18.6–18.8 y cable) y brinda asesoría presencial y a distancia en entreno, dieta, recuperación y mentalización.
-              </p>
-            </div>
-            <figcaption class="small about__caption">
-              Entorno urbano de Santa Beatriz, Lima (imagen de archivo del barrio).
-            </figcaption>
-          </figure>
-
-          <div class="about__side" data-reveal>
-            <div class="about__map-tile" aria-label="Esquema referencial de ubicación en Santa Beatriz y Lince">
-              <svg viewBox="0 0 360 240" width="360" height="240" role="img" aria-label="Plano esquemático de Av. Arequipa, Av. Petit Thouars y Calle Teodoro Cárdenas 332">
-                <rect width="360" height="240" fill="#0e2c8f" />
-                <rect x="74" y="0" width="16" height="240" fill="#2345b3" />
-                <rect x="240" y="0" width="16" height="240" fill="#2345b3" />
-                <rect x="0" y="112" width="360" height="14" fill="#2345b3" />
-                <rect x="276" y="148" width="54" height="58" fill="#1b399e" />
-                <circle cx="176" cy="119" r="14" fill="#ffd249" />
-                <circle cx="176" cy="119" r="5" fill="#0a0a0a" />
-                <text x="16" y="34" fill="#f7f7f5" font-family="Red Hat Text, sans-serif" font-size="13" font-weight="500">Av. Arequipa</text>
-                <text x="206" y="34" fill="#f7f7f5" font-family="Red Hat Text, sans-serif" font-size="13" font-weight="500">Av. Petit Thouars</text>
-                <text x="108" y="96" fill="#ffd249" font-family="Red Hat Display, sans-serif" font-size="14" font-weight="900">Teodoro Cárdenas 332</text>
-                <text x="260" y="224" fill="#d8e0ff" font-family="Red Hat Text, sans-serif" font-size="13">Hosp. Rebagliati</text>
-              </svg>
-            </div>
-
-            <dl class="about__facts">
-              <div>
-                <dt>Trayectoria</dt>
-                <dd class="nums">1989 · 37 años</dd>
-              </div>
-              <div>
-                <dt>Garantía</dt>
-                <dd class="nums">8 campeones mundiales</dd>
-              </div>
-              <div>
-                <dt>Coaches</dt>
-                <dd>Marco A. Reeves y Tracy Mendoza</dd>
-              </div>
-              <div>
-                <dt>Palmarés</dt>
-                <dd class="nums">600 medallas y trofeos</dd>
-              </div>
-            </dl>
-          </div>
+      </article>
+      <article class="parada">
+        <img src="assets/sala.webp" alt="Sala de Reeves Gym con máquinas, mancuernas y el camino amarillo en el piso" width="1000" height="760" loading="lazy">
+        <div class="parada__texto">
+          <h3>La guía de Marco Reeves</h3>
+          <p>Abrió el gimnasio en 1989. Pregúntale por tu rutina, tu dieta y tu recuperación.</p>
+          <p><a href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20nunca%20he%20entrenado.%20%C2%BFC%C3%B3mo%20empiezo%3F" target="_blank" rel="noopener noreferrer">Nunca he entrenado, ¿cómo empiezo?</a></p>
+          <p>También hay suplementos Innovate Nutrition. <a href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20%C2%BFqu%C3%A9%20suplementos%20tienen%20y%20a%20qu%C3%A9%20precio%3F" target="_blank" rel="noopener noreferrer">Pregunta qué hay y cuánto cuesta</a></p>
         </div>
-      </div>
+      </article>
+      <article class="parada">
+        <img src="assets/vigas.webp" alt="Letreros azules en las vigas del local, con los escudos del club de lucha de brazos" width="1000" height="791" loading="lazy">
+        <div class="parada__texto">
+          <h3>Lucha de brazos</h3>
+          <p>El gimnasio tiene su propio club, también femenino.</p>
+        </div>
+      </article>
     </section>
 
-    <!-- CAPÍTULO 3: PROTOCOLO Y CAMINO (Fondo carbón hierro — Tiles that grow) -->
-    <section class="chapter chapter--iron protocol" id="protocolo" data-chapter-band="iron" aria-labelledby="heading-protocolo">
-      <div class="wrap">
-        <div class="grid protocol__top">
-          <div class="protocol__heading-col" data-reveal>
-            <h2 id="heading-protocolo" class="head">Protocolo Reeves</h2>
-            <p class="protocol__why">
-              Por salud y calidad de vida, envejecer más despacio, equilibrar tu peso, ganar fuerza, socializar y divertirse. El camino completo suma inscripción, control, objetivo, entrenar, dieta y supervisión en un salón amplio, iluminado, ventilado, oxigenado y con vigilancia por cámaras.
-            </p>
-          </div>
-        </div>
-
-        <ol class="grid protocol__tiles">
-          <li class="protocol__stage protocol__stage--1" data-reveal>
-            <div class="protocol__tile">
-              <img
-                src="assets/avenida-arequipa-lima-2023.jpg"
-                width="1920"
-                height="1440"
-                alt="Avenida Arequipa en Lima, eje vial vecino al gimnasio"
-                loading="lazy"
-                decoding="async"
-              >
-            </div>
-            <h3 class="protocol__name">Inscripción y control</h3>
-            <p class="protocol__desc">Control inicial, objetivo claro y evaluación directa antes de empezar.</p>
-          </li>
-
-          <li class="protocol__stage protocol__stage--2" data-reveal>
-            <div class="protocol__tile">
-              <img
-                src="assets/closeup-weight-plate-bar.webp"
-                width="1024"
-                height="683"
-                alt="Detalle de disco de hierro y rosca metálica en barra de entrenamiento (foto de archivo)"
-                loading="lazy"
-                decoding="async"
-              >
-            </div>
-            <h3 class="protocol__name">Calentamiento y core</h3>
-            <p class="protocol__desc">Calentamiento, abdominales y estiramiento para preparar articulaciones.</p>
-          </li>
-
-          <li class="protocol__stage protocol__stage--3" data-reveal>
-            <div class="protocol__tile">
-              <img
-                src="assets/olympic-barbell.jpg"
-                width="1920"
-                height="1043"
-                alt="Barra olímpica cargada con discos sobre plataforma de entrenamiento (foto de archivo)"
-                loading="lazy"
-                decoding="async"
-              >
-            </div>
-            <h3 class="protocol__name">Fuerza y fierros</h3>
-            <p class="protocol__desc">Trabajo de fuerza con barras, racks, poleas y máquinas plate-loaded.</p>
-          </li>
-
-          <li class="protocol__stage protocol__stage--4" data-reveal>
-            <div class="protocol__tile">
-              <img
-                src="assets/henry-armstrong-trains-with-a-punching-bag.jpg"
-                width="1920"
-                height="2336"
-                alt="Atleta entrenando resistencia con saco de boxeo en archivo histórico (foto de archivo)"
-                loading="lazy"
-                decoding="async"
-              >
-            </div>
-            <h3 class="protocol__name">Resistencia y guía</h3>
-            <p class="protocol__desc">Resistencia en saco o trotadoras, dieta y supervisión constante.</p>
-          </li>
-        </ol>
+    <section class="precios" id="precios">
+      <h2>Mientras más meses tomas, menos pagas</h2>
+      <div class="planes">
+        <a class="plan" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20el%20plan%20de%201%20mes%20%28S%2F150%29." target="_blank" rel="noopener noreferrer">
+          <span class="plan__tiempo">1 mes</span><span class="plan__precio nums">S/150</span>
+          <span class="plan__pedir"><svg class="icono" aria-hidden="true"><use href="#wa"></use></svg>Lo quiero</span>
+        </a>
+        <a class="plan" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20el%20plan%20de%203%20meses%20%28S%2F300%29." target="_blank" rel="noopener noreferrer">
+          <span class="plan__tiempo">3 meses</span><span class="plan__precio nums">S/300</span>
+          <span class="plan__mes">S/100 por mes</span><span class="plan__pedir"><svg class="icono" aria-hidden="true"><use href="#wa"></use></svg>Lo quiero</span>
+        </a>
+        <a class="plan" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20el%20plan%20de%206%20meses%20%28S%2F550%29." target="_blank" rel="noopener noreferrer">
+          <span class="plan__tiempo">6 meses</span><span class="plan__precio nums">S/550</span>
+          <span class="plan__mes">Menos de S/92 por mes</span><span class="plan__pedir"><svg class="icono" aria-hidden="true"><use href="#wa"></use></svg>Lo quiero</span>
+        </a>
+        <a class="plan plan--anual" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20el%20plan%20de%201%20a%C3%B1o%20%28S%2F800%29." target="_blank" rel="noopener noreferrer">
+          <span class="plan__tiempo">1 año</span><span class="plan__precio nums">S/800</span>
+          <span class="plan__mes">Menos de S/67 por mes<br>Ahorras S/1000 frente a pagar mes a mes</span><span class="plan__pedir"><svg class="icono" aria-hidden="true"><use href="#wa"></use></svg>Lo quiero</span>
+        </a>
       </div>
-    </section>
-
-    <!-- CAPÍTULO 4: DESCUENTOS Y VERIFICADOR EN VIVO (Fondo blanco tiza — Menu list + Live Thing) -->
-    <section class="chapter chapter--chalk pricing" id="verificador" data-chapter-band="chalk" aria-labelledby="heading-descuentos">
-      <div class="wrap grid pricing__grid">
-        <div class="pricing__left" data-reveal>
-          <h2 id="heading-descuentos" class="head">Planes y becas</h2>
-          <p class="pricing__intro">
-            Descuentos oficiales vigentes en el flyer de Reeves Gym &amp; TV. No hay tarifario mensual público en línea: elige tu categoría para consultar el monto vigente por WhatsApp.
-          </p>
-
-          <figure class="pricing__figure shutter" data-reveal>
-            <img
-              src="assets/free-barbell-weight-plate-image.webp"
-              width="1024"
-              height="683"
-              alt="Barra Z y discos de hierro sobre piso de caucho negro (foto de archivo)"
-              loading="lazy"
-              decoding="async"
-            >
-            <figcaption class="small pricing__caption">
-              Equipamiento de peso libre como referencia del mundo fierrero (imagen de archivo).
-            </figcaption>
-          </figure>
-        </div>
-
-        <div class="pricing__right" data-reveal>
-          <div class="live-status" aria-live="polite">
-            <span class="live-status__badge">En Lima ahora</span>
-            <p class="live-status__text" data-lima-status>
-              Abierto 24 horas hoy, de lunes a domingo incluidos feriados.
-            </p>
-          </div>
-
-          <h3 class="pricing__group-title">Tabla de inclusión y descuentos</h3>
-          <p class="pricing__helper">Toca una categoría para preparar tu consulta directa:</p>
-
-          <ul class="menu-list" role="listbox" aria-label="Categorías de descuento Reeves Gym">
-            <li>
-              <button
-                type="button"
-                class="menu-list__row is-selected"
-                role="option"
-                aria-selected="true"
-                data-category="Personas con discapacidad"
-                data-benefit="Becados (100%)"
-                data-note="Beneficio social registrado en el flyer oficial. Confirma documentos y cupos directo en recepción o por WhatsApp."
-              >
-                <span class="menu-list__head">
-                  <span class="menu-list__name">Personas con discapacidad</span>
-                  <span class="menu-list__value nums">Becados</span>
-                </span>
-                <span class="menu-list__desc">Programa de beca social del gimnasio; ingreso accesible para silla de ruedas.</span>
-              </button>
-            </li>
-            <li>
-              <button
-                type="button"
-                class="menu-list__row"
-                role="option"
-                aria-selected="false"
-                data-category="Adulto mayor (más de 60 años)"
-                data-benefit="75% de descuento"
-                data-note="Descuento del 75% sobre la tarifa regular para entrenar fuerza, movilidad y salud."
-              >
-                <span class="menu-list__head">
-                  <span class="menu-list__name">Más de 60 años</span>
-                  <span class="menu-list__value nums">75 %</span>
-                </span>
-                <span class="menu-list__desc">Enfoque en salud, calidad de vida y envejecer más despacio con supervisión.</span>
-              </button>
-            </li>
-            <li>
-              <button
-                type="button"
-                class="menu-list__row"
-                role="option"
-                aria-selected="false"
-                data-category="Policías y Bomberos"
-                data-benefit="50% de descuento"
-                data-note="Mitad de tarifa para efectivos policiales y miembros del Cuerpo de Bomberos."
-              >
-                <span class="menu-list__head">
-                  <span class="menu-list__name">Policías y Bomberos</span>
-                  <span class="menu-list__value nums">50 %</span>
-                </span>
-                <span class="menu-list__desc">Tarifa preferencial en horarios continuos de día, madrugada o feriados.</span>
-              </button>
-            </li>
-            <li>
-              <button
-                type="button"
-                class="menu-list__row"
-                role="option"
-                aria-selected="false"
-                data-category="Jóvenes de 13 a 17 años"
-                data-benefit="50% de descuento"
-                data-note="Mitad de tarifa para adolescentes de 13 a 17 años; consulta requisitos de autorización en recepción."
-              >
-                <span class="menu-list__head">
-                  <span class="menu-list__name">Jóvenes de 13 a 17 años</span>
-                  <span class="menu-list__value nums">50 %</span>
-                </span>
-                <span class="menu-list__desc">Formación técnica en musculación, postura y resistencia desde cero.</span>
-              </button>
-            </li>
-            <li>
-              <button
-                type="button"
-                class="menu-list__row"
-                role="option"
-                aria-selected="false"
-                data-category="Universitarios hasta 22 años"
-                data-benefit="20% de descuento"
-                data-note="Descuento del 20% para estudiantes universitarios hasta los 22 años."
-              >
-                <span class="menu-list__head">
-                  <span class="menu-list__name">Universitarios hasta 22 años</span>
-                  <span class="menu-list__value nums">20 %</span>
-                </span>
-                <span class="menu-list__desc">Ideal para entrenar antes o después de clases sin límite horario.</span>
-              </button>
-            </li>
-            <li>
-              <button
-                type="button"
-                class="menu-list__row"
-                role="option"
-                aria-selected="false"
-                data-category="Tarifa general o pase diario"
-                data-benefit="Tarifa vigente en local"
-                data-note="El gimnasio no publica tarifa mensual fija en línea; confirma pase por día, mes o asesoría 1 a 1 por WhatsApp."
-              >
-                <span class="menu-list__head">
-                  <span class="menu-list__name">Categoría general</span>
-                  <span class="menu-list__value">Consultar</span>
-                </span>
-                <span class="menu-list__desc">Planes presenciales en sala y asesoría a distancia para Perú y extranjero.</span>
-              </button>
-            </li>
+      <a class="precios__pregunta" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20%C2%BFc%C3%B3mo%20puedo%20pagar%3F" target="_blank" rel="noopener noreferrer">¿Cómo puedo pagar?</a>
+      <div class="descuentos">
+        <h3>Becas y descuentos</h3>
+        <div>
+          <ul>
+            <li>Personas con discapacidad <strong>Beca</strong></li>
+            <li>Mayores de 60 años <strong>75 % menos</strong></li>
+            <li>Policías, bomberos y jóvenes de 13 a 17 <strong>50 % menos</strong></li>
+            <li>Universitarios hasta los 22 <strong>20 % menos</strong></li>
           </ul>
-
-          <div class="checker-controls">
-            <div class="checker-group">
-              <span class="checker-label">Medio de pago preferido:</span>
-              <div class="checker-pills" role="group" aria-label="Medios de pago aceptados">
-                <button type="button" class="pill-btn is-selected" aria-pressed="true" data-payment="Yape">Yape</button>
-                <button type="button" class="pill-btn" aria-pressed="false" data-payment="Plin">Plin</button>
-                <button type="button" class="pill-btn" aria-pressed="false" data-payment="Visa">Visa</button>
-                <button type="button" class="pill-btn" aria-pressed="false" data-payment="Efectivo">Efectivo</button>
-              </div>
-            </div>
-
-            <div class="checker-group">
-              <span class="checker-label">Línea de WhatsApp:</span>
-              <div class="checker-pills" role="group" aria-label="Número de WhatsApp de contacto">
-                <button type="button" class="pill-btn is-selected nums" aria-pressed="true" data-phone="51992926075" data-phone-label="+51 992 926 075">+51 992 926 075</button>
-                <button type="button" class="pill-btn nums" aria-pressed="false" data-phone="51934846520" data-phone-label="+51 934 846 520">+51 934 846 520</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="checker-result" aria-live="polite">
-            <div class="checker-result__summary">
-              <p class="checker-result__title" data-result-title>Personas con discapacidad: Becados (100%)</p>
-              <p class="checker-result__note" data-result-note>Beneficio social registrado en el flyer oficial. Confirma documentos y cupos directo en recepción o por WhatsApp.</p>
-            </div>
-            <a
-              class="button checker-result__cta"
-              data-wa-link
-              href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20consulto%20por%20la%20categor%C3%ADa%20Personas%20con%20discapacidad%20(Becados%20100%25)%20y%20deseo%20pagar%20con%20Yape."
-              target="_blank"
-              rel="noopener noreferrer"
-            >Consultar por WhatsApp</a>
-          </div>
+          <a class="precios__pregunta" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20saber%20qu%C3%A9%20descuento%20me%20corresponde." target="_blank" rel="noopener noreferrer">Pregunta por tu descuento</a>
         </div>
       </div>
     </section>
 
-    <!-- CAPÍTULO 5: UBICACIÓN Y CONTACTO (Filas de concreto alternadas — Address in display rows) -->
-    <section class="contact" id="ubicacion" data-chapter-band="concrete" aria-labelledby="heading-ubicacion">
-      <div class="contact__header wrap" data-reveal>
-        <h2 id="heading-ubicacion" class="head">Ubicación en Lima</h2>
-      </div>
+    <img class="letrero" src="assets/letrero.webp" alt="Letrero del local: 24 horas, desde 1989, Reeves Gym &amp; TV" width="1800" height="357" loading="lazy">
 
-      <div class="contact__rows">
-        <a
-          class="contact__row contact__row--a"
-          href="https://maps.google.com/?q=Calle+Teodoro+Cardenas+332,+Santa+Beatriz,+Lima"
-          target="_blank"
-          rel="noopener noreferrer"
-          data-reveal
-        >
-          <span class="wrap contact__row-inner">
-            <span class="contact__main">Teodoro Cárdenas 332</span>
-            <span class="contact__meta">Abrir en Google Maps</span>
-          </span>
-        </a>
-
-        <div class="contact__row contact__row--b" data-reveal>
-          <span class="wrap contact__row-inner">
-            <span class="contact__main">Santa Beatriz · Lince</span>
-            <span class="contact__meta">Entre cdra. 12 y 13 Av. Petit Thouars · cerca al Hospital Rebagliati</span>
-          </span>
+    <section class="donde" id="ubicacion">
+      <div class="donde__texto">
+        <h2>Teodoro Cárdenas 332, Santa Beatriz</h2>
+        <p>Entre las cuadras 12 y 13 de la avenida Petit Thouars.</p>
+        <p>4.1 estrellas en Google con 224 reseñas. <a href="https://www.google.com/maps/search/?api=1&amp;query=Reeves%20Gym&amp;query_place_id=ChIJmQcdJvPIBZER-M3W_LW18vE" target="_blank" rel="noopener noreferrer">Léelas en Google Maps</a></p>
+        <div class="donde__botones" data-contacto>
+          <a class="boton boton--linea" href="https://www.google.com/maps/dir/?api=1&amp;destination=Reeves%20Gym&amp;destination_place_id=ChIJmQcdJvPIBZER-M3W_LW18vE" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+          <a class="boton boton--wa" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20%C2%BFpuedo%20pasar%20a%20conocer%20el%20local%3F" target="_blank" rel="noopener noreferrer"><svg class="icono" aria-hidden="true"><use href="#wa"></use></svg>¿Puedo pasar a conocerlo?</a>
         </div>
-
-        <div class="contact__row contact__row--a" data-reveal>
-          <span class="wrap contact__row-inner">
-            <span class="contact__main">24 horas · Lun a Dom</span>
-            <span class="contact__meta">Incluidos feriados · paraderos Arequipa, Manuel Segura y Petit Thouars 1241</span>
-          </span>
-        </div>
-
-        <a class="contact__row contact__row--b" href="tel:+51992926075" data-reveal>
-          <span class="wrap contact__row-inner">
-            <span class="contact__main nums">+51 992 926 075</span>
-            <span class="contact__meta nums">Secundario +51 934 846 520 · Fijo (01) 472-4078</span>
-          </span>
-        </a>
-
-        <a
-          class="contact__row contact__row--action"
-          href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20voy%20a%20entrenar%20a%20Teodoro%20C%C3%A1rdenas%20332.%20%C2%BFMe%20confirman%20horarios%20de%20recepci%C3%B3n%3F"
-          target="_blank"
-          rel="noopener noreferrer"
-          data-reveal
-        >
-          <span class="wrap contact__row-inner contact__row-inner--action">
-            <span class="contact__main">Ni un paso atrás</span>
-            <span class="contact__circle-btn" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5">
-                <path d="M5 12h14M13 6l6 6-6 6" />
-              </svg>
-            </span>
-          </span>
-        </a>
       </div>
+      <iframe class="mapa" title="Mapa de Reeves Gym" src="https://www.google.com/maps?q=Reeves%20Gym%2C%20Teodoro%20C%C3%A1rdenas%20332%2C%20Lima&amp;z=16&amp;hl=es&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </section>
   </main>
 
-  <!-- CAPÍTULO 6: FOOTER DE BLOQUES -->
-  <footer class="footer" data-chapter-band="iron">
-    <div class="footer__grid">
-      <div class="footer__tile footer__tile--statement" data-reveal>
-        <p class="footer__motto">
-          “Ni un paso atrás — hasta lograr el objetivo.”
-        </p>
-        <div class="footer__social-and-credits">
-          <p class="small">
-            Redes oficiales:
-            <a class="link-plain" href="https://www.instagram.com/reevesgym/" target="_blank" rel="noopener noreferrer">@reevesgym</a>,
-            <a class="link-plain" href="https://www.tiktok.com/@marcoantonioreeves" target="_blank" rel="noopener noreferrer">@marcoantonioreeves</a>,
-            <a class="link-plain" href="https://www.facebook.com/ReevesGymPeru" target="_blank" rel="noopener noreferrer">Facebook ReevesGymPeru</a>,
-            <a class="link-plain" href="https://www.atom.bio/reevesgym" target="_blank" rel="noopener noreferrer">atom.bio/reevesgym</a> y
-            Fuego TV (@fuegotvpe).
-          </p>
-          <p class="credits small">
-            Pictures:
-            <a href="https://commons.wikimedia.org/wiki/File:Olympic_barbell.jpg" target="_blank" rel="noopener noreferrer">“Olympic barbell”</a> by Tomáš Pilík, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>, via Wikimedia Commons;
-            <a href="https://www.rawpixel.com/image/5911898/image-background-public-domain-free" target="_blank" rel="noopener noreferrer">“Free barbell weight plate image”</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>, via rawpixel;
-            <a href="https://www.rawpixel.com/image/6029749/photo-image-public-domain-free-plates" target="_blank" rel="noopener noreferrer">“Closeup weight plate bar”</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>, via rawpixel;
-            <a href="https://commons.wikimedia.org/w/index.php?curid=117475828" target="_blank" rel="noopener noreferrer">“Henry Armstrong trains with a punching bag”</a> by Los Angeles Daily News, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, via Wikimedia Commons;
-            <a href="https://commons.wikimedia.org/w/index.php?curid=155031292" target="_blank" rel="noopener noreferrer">“Avenida Arequipa, Lima, 2023”</a> by Daniell Veramendi, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons;
-            <a href="https://commons.wikimedia.org/w/index.php?curid=202375964" target="_blank" rel="noopener noreferrer">“Istituto Italiano di Cultura en Santa Beatriz (Lima, Perú) (20251228 01)”</a> by AlejandroFC, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons.
-          </p>
-        </div>
-      </div>
-
-      <nav class="footer__tile footer__tile--nav" aria-label="Enlaces del pie de página" data-reveal>
-        <ul class="footer__nav-list">
-          <li><a class="link" href="#inicio">Inicio</a></li>
-          <li><a class="link" href="#historia">Historia</a></li>
-          <li><a class="link" href="#protocolo">Protocolo Reeves</a></li>
-          <li><a class="link" href="#verificador">Planes y becas</a></li>
-          <li><a class="link" href="#ubicacion">Ubicación</a></li>
-        </ul>
-      </nav>
-
-      <div class="footer__tile footer__tile--time" data-reveal>
-        <p class="footer__city">Lima, Perú</p>
-        <p class="footer__clock nums" data-lima-clock>Abierto 24 horas</p>
-      </div>
-
-      <div class="footer__tile footer__tile--contact" data-reveal>
-        <p class="small">Pagos: Efectivo, Visa, Yape y Plin</p>
-        <div class="footer__phones">
-          <a class="link nums" href="https://wa.me/51992926075" target="_blank" rel="noopener noreferrer">+51 992 926 075</a>
-          <a class="link nums" href="https://wa.me/51934846520" target="_blank" rel="noopener noreferrer">+51 934 846 520</a>
-        </div>
-      </div>
-
-      <div class="footer__tile footer__tile--wordmark" data-reveal>
-        <span class="footer__wordmark">REEVES GYM &amp; TV</span>
-      </div>
-
-      <a
-        class="footer__tile footer__tile--accent"
-        href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20inscribirme%20o%20visitar%20el%20local%20en%20Teodoro%20C%C3%A1rdenas%20332."
-        target="_blank"
-        rel="noopener noreferrer"
-        data-reveal
-      >
-        <span class="footer__cta-text">Habla con Reeves</span>
-        <svg class="footer__cta-arrow" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true">
-          <path d="M8 24h32M28 12l12 12-12 12" />
-        </svg>
-      </a>
+  <footer class="pie">
+    <div class="pie__lema">
+      <img class="logo" src="assets/logo.webp" alt="Reeves Gym" width="240" height="240" loading="lazy">
+      <p>Ni un paso atrás hasta lograr tus objetivos</p>
     </div>
+    <div class="pie__columnas">
+      <div>
+        <h2>Horario</h2>
+        <p>24 horas, todos los días.<br>También feriados.</p>
+      </div>
+      <div>
+        <h2>Llámanos</h2>
+        <a class="nums" href="tel:+51992926075">992 926 075</a>
+      </div>
+      <div>
+        <h2>Síguenos</h2>
+        <ul class="pie__redes">
+          <li><a href="https://www.instagram.com/reevesgym/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icono" aria-hidden="true"><use href="#instagram"></use></svg></a></li>
+          <li><a href="https://www.tiktok.com/@marcoantonioreeves" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg class="icono" aria-hidden="true"><use href="#tiktok"></use></svg></a></li>
+          <li><a href="https://www.facebook.com/ReevesGymPeru" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg class="icono" aria-hidden="true"><use href="#facebook"></use></svg></a></li>
+        </ul>
+      </div>
+    </div>
+    <nav class="pie__menu" aria-label="Pie de página">
+      <a href="#gimnasio">El gimnasio</a>
+      <a href="#precios">Planes</a>
+      <a href="#ubicacion">Ubicación</a>
+    </nav>
+    <p class="pie__legal">© Reeves Gym &amp; TV</p>
   </footer>
 
-  <script src="app.js" defer></script>
+  <nav class="barra" aria-label="Contacto rápido" data-barra>
+    <a class="boton boton--wa" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20para%20inscribirme." target="_blank" rel="noopener noreferrer"><svg class="icono" aria-hidden="true"><use href="#wa"></use></svg>WhatsApp</a>
+    <a class="boton" href="https://www.google.com/maps/dir/?api=1&amp;destination=Reeves%20Gym&amp;destination_place_id=ChIJmQcdJvPIBZER-M3W_LW18vE" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+  </nav>
+
 </body>
 </html>
