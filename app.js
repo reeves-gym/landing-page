@@ -78,9 +78,8 @@
     }
   }
 
-  /* ---------- 3. Live Lima 24h status & clock ---------- */
+  /* ---------- 3. Live Lima 24h status ---------- */
   const statusEl = document.querySelector('[data-lima-status]');
-  const clockEl = document.querySelector('[data-lima-clock]');
   const heroStatusEl = document.querySelector('[data-hero-status]');
 
   const updateLimaTime = () => {
@@ -102,9 +101,6 @@
       }
       if (heroStatusEl) {
         heroStatusEl.textContent = `Abierto ahora (${timeText}), también domingos y feriados.`;
-      }
-      if (clockEl) {
-        clockEl.textContent = `${timeText} · Abierto 24 h`;
       }
     } catch (_) {
       /* Fallback text remains in HTML */

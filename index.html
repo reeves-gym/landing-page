@@ -13,6 +13,9 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <svg style="display:none">
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+  </svg>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
   <header class="site-nav" data-nav data-chapter="chalk">
@@ -25,7 +28,7 @@
         <a class="link" href="#ubicacion">Ubicación</a>
       </nav>
       <div class="site-nav__actions">
-        <a class="button site-nav__cta" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20sobre%20planes%20y%20horarios%2024%20horas." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a class="button button--whatsapp site-nav__cta" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20sobre%20planes%20y%20horarios%2024%20horas." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>WhatsApp</a>
         <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="menu-movil">Menú</button>
       </div>
     </div>
@@ -43,7 +46,7 @@
         <li><a href="#verificador">Descuentos</a></li>
         <li><a href="#ubicacion">Ubicación</a></li>
       </ul>
-      <a class="button mobile-menu__cta" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20sobre%20planes%20y%20horarios%2024%20horas." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+      <a class="button button--whatsapp mobile-menu__cta" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20sobre%20planes%20y%20horarios%2024%20horas." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>Escribir por WhatsApp</a>
     </div>
   </div>
 
@@ -62,8 +65,8 @@
             <p class="hero__lead">Gimnasio fierrero desde 1989 en Calle Teodoro Cárdenas 332, Santa Beatriz, Lima.</p>
           </div>
           <div class="hero__actions" data-hero-actions>
-            <a class="button" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20sobre%20planes%20y%20horarios%2024%20horas." target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a>
-            <a class="button button--outline" href="https://maps.google.com/?q=Calle+Teodoro+Cardenas+332,+Santa+Beatriz,+Lima" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+            <a class="button button--whatsapp" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20sobre%20planes%20y%20horarios%2024%20horas." target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>Escríbenos</a>
+            <a class="button button--outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Reeves%20Gym&amp;destination_place_id=ChIJmQcdJvPIBZER-M3W_LW18vE" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
           </div>
         </div>
       </div>
@@ -382,12 +385,12 @@
               <p class="checker-result__note" data-result-note>Beneficio social registrado en el flyer oficial. Confirma documentos y cupos directo en recepción o por WhatsApp.</p>
             </div>
             <a
-              class="button checker-result__cta"
+              class="button button--whatsapp checker-result__cta"
               data-wa-link
               href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20consulto%20por%20la%20categor%C3%ADa%20Personas%20con%20discapacidad%20(Becados%20100%25)%20y%20deseo%20pagar%20con%20Yape."
               target="_blank"
               rel="noopener noreferrer"
-            >Consultar por WhatsApp</a>
+            ><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>Consultar por WhatsApp</a>
           </div>
         </div>
       </div>
@@ -402,7 +405,7 @@
       <div class="contact__rows">
         <a
           class="contact__row contact__row--a"
-          href="https://maps.google.com/?q=Calle+Teodoro+Cardenas+332,+Santa+Beatriz,+Lima"
+          href="https://www.google.com/maps/search/?api=1&amp;query=Reeves%20Gym&amp;query_place_id=ChIJmQcdJvPIBZER-M3W_LW18vE"
           target="_blank"
           rel="noopener noreferrer"
           data-reveal
@@ -434,99 +437,62 @@
           </span>
         </a>
 
-        <a
-          class="contact__row contact__row--action"
-          href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20voy%20a%20entrenar%20a%20Teodoro%20C%C3%A1rdenas%20332.%20%C2%BFMe%20confirman%20horarios%20de%20recepci%C3%B3n%3F"
-          target="_blank"
-          rel="noopener noreferrer"
-          data-reveal
-        >
-          <span class="wrap contact__row-inner contact__row-inner--action">
-            <span class="contact__main">Ni un paso atrás</span>
-            <span class="contact__circle-btn" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5">
-                <path d="M5 12h14M13 6l6 6-6 6" />
-              </svg>
-            </span>
-          </span>
-        </a>
+        <div class="contact__row contact__row--action" data-reveal>
+          <div class="wrap contact__row-inner contact__row-inner--action">
+            <p class="contact__main">Ni un paso atrás</p>
+            <a class="button button--whatsapp" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20sobre%20planes%20y%20horarios%2024%20horas." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>Escríbenos por WhatsApp</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- CAPÍTULO 6: FOOTER DE BLOQUES -->
+  <!-- CAPÍTULO 6: FOOTER -->
   <footer class="footer" data-chapter-band="iron">
-    <div class="footer__grid">
-      <div class="footer__tile footer__tile--statement" data-reveal>
-        <p class="footer__motto">
-          “Ni un paso atrás — hasta lograr el objetivo.”
-        </p>
-        <div class="footer__social-and-credits">
-          <p class="small">
-            Redes oficiales:
-            <a class="link-plain" href="https://www.instagram.com/reevesgym/" target="_blank" rel="noopener noreferrer">@reevesgym</a>,
-            <a class="link-plain" href="https://www.tiktok.com/@marcoantonioreeves" target="_blank" rel="noopener noreferrer">@marcoantonioreeves</a>,
-            <a class="link-plain" href="https://www.facebook.com/ReevesGymPeru" target="_blank" rel="noopener noreferrer">Facebook ReevesGymPeru</a>,
-            <a class="link-plain" href="https://www.atom.bio/reevesgym" target="_blank" rel="noopener noreferrer">atom.bio/reevesgym</a> y
-            Fuego TV (@fuegotvpe).
-          </p>
-          <p class="credits small">
-            Pictures:
-            <a href="https://commons.wikimedia.org/wiki/File:Olympic_barbell.jpg" target="_blank" rel="noopener noreferrer">“Olympic barbell”</a> by Tomáš Pilík, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>, via Wikimedia Commons;
-            <a href="https://www.rawpixel.com/image/5911898/image-background-public-domain-free" target="_blank" rel="noopener noreferrer">“Free barbell weight plate image”</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>, via rawpixel;
-            <a href="https://www.rawpixel.com/image/6029749/photo-image-public-domain-free-plates" target="_blank" rel="noopener noreferrer">“Closeup weight plate bar”</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>, via rawpixel;
-            <a href="https://commons.wikimedia.org/w/index.php?curid=117475828" target="_blank" rel="noopener noreferrer">“Henry Armstrong trains with a punching bag”</a> by Los Angeles Daily News, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, via Wikimedia Commons;
-            <a href="https://commons.wikimedia.org/w/index.php?curid=155031292" target="_blank" rel="noopener noreferrer">“Avenida Arequipa, Lima, 2023”</a> by Daniell Veramendi, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons;
-            <a href="https://commons.wikimedia.org/w/index.php?curid=202375964" target="_blank" rel="noopener noreferrer">“Istituto Italiano di Cultura en Santa Beatriz (Lima, Perú) (20251228 01)”</a> by AlejandroFC, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons.
-          </p>
+    <div class="wrap">
+      <div class="footer__columns">
+        <div>
+          <p class="footer__brand">Reeves Gym &amp; TV</p>
+          <p>Gimnasio fierrero desde 1989</p>
+        </div>
+        <div>
+          <h2 class="footer__title">Visítanos</h2>
+          <ul class="footer__list">
+            <li><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Reeves%20Gym&amp;query_place_id=ChIJmQcdJvPIBZER-M3W_LW18vE" target="_blank" rel="noopener noreferrer">Calle Teodoro Cárdenas 332, Santa Beatriz, Lima</a></li>
+            <li>Abierto 24 horas</li>
+            <li><a class="link nums" href="tel:+51992926075">992 926 075</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__title">Síguenos</h2>
+          <ul class="footer__list footer__list--social">
+            <li><a class="link" href="https://www.instagram.com/reevesgym/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a class="link" href="https://www.tiktok.com/@marcoantonioreeves" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+            <li><a class="link" href="https://www.facebook.com/ReevesGymPeru" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          </ul>
         </div>
       </div>
 
-      <nav class="footer__tile footer__tile--nav" aria-label="Enlaces del pie de página" data-reveal>
-        <ul class="footer__nav-list">
-          <li><a class="link" href="#inicio">Inicio</a></li>
-          <li><a class="link" href="#historia">Historia</a></li>
-          <li><a class="link" href="#protocolo">Protocolo Reeves</a></li>
-          <li><a class="link" href="#verificador">Planes y becas</a></li>
-          <li><a class="link" href="#ubicacion">Ubicación</a></li>
-        </ul>
-      </nav>
-
-      <div class="footer__tile footer__tile--time" data-reveal>
-        <p class="footer__city">Lima, Perú</p>
-        <p class="footer__clock nums" data-lima-clock>Abierto 24 horas</p>
+      <div class="footer__bottom small">
+        <p>© Reeves Gym &amp; TV</p>
+        <details class="credits">
+          <summary>Créditos de fotos</summary>
+          <p>
+            <a href="https://commons.wikimedia.org/wiki/File:Olympic_barbell.jpg" target="_blank" rel="noopener noreferrer">“Olympic barbell”</a>, de Tomáš Pilík, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>, vía Wikimedia Commons;
+            <a href="https://www.rawpixel.com/image/5911898/image-background-public-domain-free" target="_blank" rel="noopener noreferrer">“Free barbell weight plate image”</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>, vía rawpixel;
+            <a href="https://www.rawpixel.com/image/6029749/photo-image-public-domain-free-plates" target="_blank" rel="noopener noreferrer">“Closeup weight plate bar”</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0</a>, vía rawpixel;
+            <a href="https://commons.wikimedia.org/w/index.php?curid=117475828" target="_blank" rel="noopener noreferrer">“Henry Armstrong trains with a punching bag”</a>, de Los Angeles Daily News, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, vía Wikimedia Commons;
+            <a href="https://commons.wikimedia.org/w/index.php?curid=155031292" target="_blank" rel="noopener noreferrer">“Avenida Arequipa, Lima, 2023”</a>, de Daniell Veramendi, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, vía Wikimedia Commons;
+            <a href="https://commons.wikimedia.org/w/index.php?curid=202375964" target="_blank" rel="noopener noreferrer">“Istituto Italiano di Cultura en Santa Beatriz (Lima, Perú) (20251228 01)”</a>, de AlejandroFC, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, vía Wikimedia Commons.
+          </p>
+        </details>
       </div>
-
-      <div class="footer__tile footer__tile--contact" data-reveal>
-        <p class="small">Pagos: Efectivo, Visa, Yape y Plin</p>
-        <div class="footer__phones">
-          <a class="link nums" href="https://wa.me/51992926075" target="_blank" rel="noopener noreferrer">+51 992 926 075</a>
-          <a class="link nums" href="https://wa.me/51934846520" target="_blank" rel="noopener noreferrer">+51 934 846 520</a>
-        </div>
-      </div>
-
-      <div class="footer__tile footer__tile--wordmark" data-reveal>
-        <span class="footer__wordmark">REEVES GYM &amp; TV</span>
-      </div>
-
-      <a
-        class="footer__tile footer__tile--accent"
-        href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20inscribirme%20o%20visitar%20el%20local%20en%20Teodoro%20C%C3%A1rdenas%20332."
-        target="_blank"
-        rel="noopener noreferrer"
-        data-reveal
-      >
-        <span class="footer__cta-text">Habla con Reeves</span>
-        <svg class="footer__cta-arrow" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true">
-          <path d="M8 24h32M28 12l12 12-12 12" />
-        </svg>
-      </a>
     </div>
   </footer>
 
   <nav class="quick-bar" aria-label="Contacto rápido" data-quick-bar>
-    <a class="quick-bar__link quick-bar__link--whatsapp" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20sobre%20planes%20y%20horarios%2024%20horas." target="_blank" rel="noopener noreferrer">WhatsApp</a>
-    <a class="quick-bar__link" href="https://maps.google.com/?q=Calle+Teodoro+Cardenas+332,+Santa+Beatriz,+Lima" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+    <a class="quick-bar__link quick-bar__link--whatsapp" href="https://wa.me/51992926075?text=Hola%20Reeves%20Gym%2C%20quiero%20informaci%C3%B3n%20sobre%20planes%20y%20horarios%2024%20horas." target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>WhatsApp</a>
+    <a class="quick-bar__link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Reeves%20Gym&amp;destination_place_id=ChIJmQcdJvPIBZER-M3W_LW18vE" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
   </nav>
 
   <script src="app.js" defer></script>
