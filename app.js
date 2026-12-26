@@ -1,20 +1,15 @@
 const hora = document.querySelector('[data-hora]');
 const ponerHora = () => {
   const t = new Intl.DateTimeFormat('es-PE', { timeZone: 'America/Lima', hour: 'numeric', minute: '2-digit', hour12: true }).format(new Date());
-  hora.textContent = `Abierto ahora (${t}).`;
+  hora.textContent = `Abierto las 24 horas. ${/^0?1:/.test(t) ? 'Es la' : 'Son las'} ${t.replace(/\s/g, '\u00a0')}`;
 };
 ponerHora();
 setInterval(ponerHora, 30000);
 
-const alVer = new IntersectionObserver((es) => es.forEach((e) => {
-  if (e.isIntersecting) { e.target.classList.add('se-ve'); alVer.unobserve(e.target); }
-}), { threshold: 0.35 });
-document.querySelectorAll('[data-ver]').forEach((el) => alVer.observe(el));
-
-// La barra fija se esconde mientras haya otros botones de contacto a la vista
+// La barra fija y el WhatsApp del encabezado se esconden mientras haya otros botones de contacto a la vista
 const aLaVista = new Set();
 const contacto = new IntersectionObserver((es) => {
   es.forEach((e) => aLaVista[e.isIntersecting ? 'add' : 'delete'](e.target));
-  document.querySelector('[data-barra]').classList.toggle('se-ve', !aLaVista.size);
-});
+  document.querySelectorAll('[data-barra]').forEach((el) => el.classList.toggle('se-ve', !aLaVista.size));
+}, { rootMargin: '-72px 0px 0px' });
 document.querySelectorAll('[data-contacto]').forEach((el) => contacto.observe(el));
