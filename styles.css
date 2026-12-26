@@ -103,16 +103,16 @@ img { display: block; width: 100%; }
 .mapa { display: block; width: 100%; height: 22rem; border: 0; }
 
 /* Pie */
-.pie { padding: 4rem var(--margen) 7rem; background: var(--carbon); text-align: center; }
-.pie .logo { width: 6rem; height: 6rem; margin-inline: auto; }
-.pie a { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; text-decoration: none; }
-.pie h2 { margin-bottom: 0.4rem; }
-.pie h2, .pie__menu { font-size: 1rem; font-weight: 700; }
-.pie__columnas { display: grid; justify-items: center; gap: 1.5rem; margin-top: 2rem; }
-.pie__columnas p { font-size: 1rem; line-height: 1.45; }
-.pie__redes { display: flex; justify-content: center; }
-.pie__redes a { width: 2.75rem; }
-.pie__menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 2.25rem; margin-top: 1.5rem; }
+.pie { padding: 3.5rem var(--margen) 7rem; background: var(--amarillo); color: var(--negro); }
+.pie :focus-visible { outline-color: var(--negro); }
+.pie .logo { width: 6rem; height: 6rem; }
+.pie__lema p { max-width: 9em; margin-top: 1.5rem; font-family: var(--titulo); font-weight: 900; font-size: clamp(min(2.75rem, 12vw), 6vw, 5rem); line-height: 1.02; text-wrap: balance; }
+.pie a { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
+.pie h2 { margin-bottom: 0.2rem; font-size: 1rem; font-weight: 700; }
+.pie__columnas { display: grid; gap: 1.5rem; margin-top: 2.5rem; }
+.pie__redes { display: flex; gap: 0.5rem; margin-left: -0.7rem; }
+.pie__redes a { justify-content: center; width: 2.75rem; }
+.pie__menu { display: flex; flex-wrap: wrap; gap: 0 2.25rem; margin-top: 1.5rem; font-weight: 700; }
 .pie__legal { margin-top: 0.75rem; font-size: 0.875rem; }
 
 /* Barra fija en celular */
@@ -142,21 +142,24 @@ img { display: block; width: 100%; }
   .portada .foto { --img: url(assets/portada.webp); }
   .portada__lugar { font-size: 1.375rem; }
   .portada__dato { font-size: 1.125rem; }
-  .carril { padding-left: 0; }
+  .carril { display: grid; grid-template: repeat(12, minmax(6.4rem, auto)) / 1fr 10rem 1fr; padding-left: 0; }
   .carril__piso { left: calc(50% - 5rem); width: 10rem; }
-  .carril h2 { top: 5.5rem; font-size: 6.5rem; }
-  .parada { display: grid; grid-template-columns: 1fr 10rem 1fr; height: 27rem; }
-  .parada img { grid-area: 1 / 1; height: 100%; min-height: 0; aspect-ratio: auto; }
-  .parada__texto { grid-area: 1 / 3; align-self: center; padding: 1rem var(--margen) 1rem clamp(1.5rem, 4vw, 4rem); }
-  .parada:nth-of-type(even) img { grid-column: 3; }
-  .parada:nth-of-type(even) .parada__texto { grid-column: 1; padding: 1rem clamp(1.5rem, 4vw, 4rem) 1rem var(--margen); }
+  .carril h2 { top: 5.5rem; font-size: 6rem; }
+  .parada { display: contents; }
+  .parada img { height: 100%; min-height: 0; aspect-ratio: auto; contain: size; }
+  .parada__texto { align-self: center; padding: 1.5rem var(--margen) 1.5rem clamp(1.5rem, 4vw, 4rem); }
+  .parada:nth-of-type(1) img { grid-area: 1 / 1 / 5; }
+  .parada:nth-of-type(1) .parada__texto { grid-area: 1 / 3 / 4; }
+  .parada:nth-of-type(2) img { grid-area: 4 / 3 / 10; }
+  .parada:nth-of-type(2) .parada__texto { grid-area: 5 / 1 / 9; padding-inline: var(--margen) clamp(1.5rem, 4vw, 4rem); }
+  .parada:nth-of-type(3) img { grid-area: 9 / 1 / 13; }
+  .parada:nth-of-type(3) .parada__texto { grid-area: 10 / 3 / 13; }
   .plan { grid-template-columns: 0.8fr 0.8fr 1.5fr auto; column-gap: 2rem; }
   .plan__precio { text-align: left; }
   .descuentos { grid-template-columns: 1fr 2fr; }
-  .pie { padding-bottom: 4rem; }
-  .pie__menu { margin-top: 3rem; }
-  .pie__legal { margin-top: 1.5rem; }
-  .pie__columnas { grid-template-columns: repeat(3, 1fr); max-width: 56rem; margin: 3rem auto 0; }
+  .pie { display: grid; grid-template-columns: 1fr auto; gap: 3rem 4rem; padding-block: 4.5rem 2.5rem; }
+  .pie__columnas { align-content: end; margin-top: 0; }
+  .pie__menu, .pie__legal { align-self: center; margin-top: 0; }
 }
 @media (min-width: 64em), (min-width: 48em) and (orientation: landscape) {
   .portada { display: grid; grid-template-columns: auto 1fr; }
@@ -170,7 +173,7 @@ img { display: block; width: 100%; }
   .mapa { height: 28rem; }
 }
 @media (hover: hover) {
-  .pie a:hover { color: var(--amarillo); }
+  .pie a:hover { color: var(--azul); }
   .plan:hover { background: var(--amarillo); color: var(--negro); box-shadow: -1rem 0 var(--amarillo), 1rem 0 var(--amarillo); }
 }
 
