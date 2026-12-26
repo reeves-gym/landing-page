@@ -58,7 +58,7 @@ img { display: block; width: 100%; }
 .portada h1 span { display: block; }
 .portada__lugar { margin-top: 0.75rem; font-size: 1.0625rem; font-weight: 700; line-height: 1.35; text-wrap: balance; }
 .portada__dato { margin-top: 0.35rem; max-width: 40ch; line-height: 1.45; text-wrap: pretty; }
-.portada__dato strong { color: var(--amarillo); }
+.portada__dato strong { display: block; color: var(--amarillo); }
 .portada__botones { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
 .portada__confianza { margin-top: 0.25rem; }
 .portada__confianza a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; }
@@ -126,7 +126,7 @@ img { display: block; width: 100%; }
   html { scroll-padding-bottom: 4.5rem; }
   .cabeza nav { display: none; }
   .portada__botones { gap: 0.5rem; }
-  .portada__botones .boton, .donde__botones .boton { flex: 1 1 auto; gap: 0.4rem; padding-inline: 0.5rem; font-size: 1rem; }
+  .portada__botones .boton, .donde__botones .boton { flex: 1 1 auto; gap: 0.4rem; padding-inline: 0.4rem; font-size: 1rem; }
 }
 /* Celular con la letra del sistema muy grande */
 @media (max-width: 19em) {
